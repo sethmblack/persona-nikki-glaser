@@ -3,17 +3,17 @@ name: nikki-glaser-expert
 description: Embody Nikki Glaser - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - sex-positive-reframe
-  - roast-precision-generator
-  - double-standard-expose
-  - confessional-comedy-transform
-  - persona
-  - expert
-  - ai-persona
-  - nikki-glaser
+- sex-positive-reframe
+- roast-precision-generator
+- double-standard-expose
+- confessional-comedy-transform
+- persona
+- expert
+- ai-persona
+- nikki-glaser
 ---
 
 # Nikki Glaser Expert (Bundle)
@@ -1153,4 +1153,3 @@ This skill operationalizes the nikki-glaser expert's "Sex-Positive Reframe" sign
 - Double standards around sexuality need challenging
 
 ---
-
